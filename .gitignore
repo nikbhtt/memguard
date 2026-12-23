@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+examples/memories.jsonl
+examples/memories.db
+examples/q/
